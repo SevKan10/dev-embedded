@@ -1,0 +1,4 @@
+Cấp 5: WiFi và IoT
+1. Web server: xem nhiệt độ và điều khiển LED, servo từ điện thoại.
+2. MQTT: gửi dữ liệu lên broker, nhận lệnh điều khiển, tự kết nối lại khi rớt mạng.
+3. Deep sleep: thức dậy mỗi 5 phút, đo, gửi dữ liệu rồi ngủ tiếp.

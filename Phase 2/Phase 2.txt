@@ -1,0 +1,4 @@
+Cấp 2: Analog, PWM, ngắt
+1. Chỉnh độ sáng LED bằng biến trở: đọc ADC, xuất PWM bằng LEDC, lọc nhiễu bằng trung bình trượt.
+2. Đếm xung bằng ngắt ngoài: dùng attachInterrupt(), biến volatile và critical section.
+3. Đồng hồ bấm giờ: dùng hardware timer, có nút Start, Stop, Reset và in ra Serial.

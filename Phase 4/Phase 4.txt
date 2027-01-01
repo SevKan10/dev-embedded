@@ -1,0 +1,3 @@
+Cấp 4: FreeRTOS
+1. Đa nhiệm: tách việc đọc cảm biến, hiển thị và nháy LED thành các task riêng.
+2. Queue và mutex: task cảm biến gửi dữ liệu qua queue, dùng mutex bảo vệ Serial hoặc I2C.

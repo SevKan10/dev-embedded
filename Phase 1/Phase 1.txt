@@ -1,0 +1,4 @@
+Cấp 1: Khởi động lại (GPIO, thời gian)
+1. Đèn giao thông: 3 LED chạy đỏ, xanh, vàng theo chu kỳ. Làm bằng delay() trước, sau đó viết lại bằng millis().
+2. Nút nhấn bật/tắt LED: mỗi lần nhấn thì đổi trạng thái, tự chống dội (debounce), không dùng thư viện.
+3. Nhấn ngắn, nhấn giữ, nhấn đúp: mỗi kiểu điều khiển một chế độ nháy khác nhau. Gợi ý: dùng máy trạng thái (state machine).

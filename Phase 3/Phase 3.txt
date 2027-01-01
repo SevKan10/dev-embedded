@@ -1,0 +1,4 @@
+Cấp 3: Giao tiếp
+1. Điều khiển qua UART: gõ LED ON, PWM 128, STATUS để ra lệnh. Thử thách: không dùng String, lệnh sai phải báo lỗi.
+2. Trạm đo nhiệt độ: đọc DHT22, hiển thị lên OLED, kêu buzzer khi quá ngưỡng.
+3. Lưu cài đặt: chỉnh ngưỡng ở bài 8 bằng nút nhấn và lưu bằng Preferences, mất điện vẫn còn.
