@@ -4,7 +4,7 @@ Các bài tập dưới đây được sắp xếp thành 5 giai đoạn, đi t�
 
 ## Cấp 1: Khởi động lại — GPIO và thời gian
 
-- [ ] **Đèn giao thông:** Dùng 3 LED mô phỏng đèn đỏ, xanh, vàng chạy theo chu kỳ. Làm phiên bản đầu bằng `delay()`, sau đó viết lại không chặn bằng `millis()`.
+- [x] **Đèn giao thông:** Dùng 3 LED mô phỏng đèn đỏ, xanh, vàng chạy theo chu kỳ. Làm phiên bản đầu bằng `delay()`, sau đó viết lại không chặn bằng `millis()`.
 - [ ] **Nút nhấn bật/tắt LED:** Mỗi lần nhấn đổi trạng thái LED. Tự viết debounce, không dùng thư viện.
 - [ ] **Nhấn ngắn, nhấn giữ, nhấn đúp:** Mỗi kiểu nhấn điều khiển một chế độ nháy khác nhau. Gợi ý: tổ chức xử lý bằng state machine.
 
